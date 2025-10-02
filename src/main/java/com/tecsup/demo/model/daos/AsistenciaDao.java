@@ -1,0 +1,8 @@
+package com.tecsup.demo.model.daos;
+
+import com.tecsup.demo.model.entities.Asistencia;
+import java.util.List;
+
+public interface AsistenciaDao extends EntidadDao<Asistencia, Integer> {
+    List<Asistencia> findBySesion(int codigoSesion);
+}
